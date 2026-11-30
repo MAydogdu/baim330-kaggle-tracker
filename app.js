@@ -697,8 +697,14 @@ function renderHeroChart(data) {
   const datasets = [];
   let colorIdx = 0;
 
-  // Filter series that have recorded points
-  const activeSeries = (data.series || []).filter(s => s.points && s.points.length > 0);
+  // Filter series that have recorded points from Nov 10, 2026 onward
+  const HERO_START_DATE = '2026-11-10';
+  const activeSeries = (data.series || [])
+    .map(s => ({
+      ...s,
+      points: (s.points || []).filter(p => p.x >= HERO_START_DATE)
+    }))
+    .filter(s => s.points.length > 0);
 
   activeSeries.forEach(item => {
     const color = TEAM_COLORS[colorIdx % TEAM_COLORS.length];
@@ -772,6 +778,8 @@ function renderHeroChart(data) {
         },
         y: {
           reverse: true,
+          max: 0.20,
+          suggestedMin: 0.12,
           grid: { color: 'rgba(226, 232, 240, 0.6)' },
           title: { display: true, text: 'Daily Best RMSE (Lower is Better)', font: { size: 10, weight: 'bold' } },
           ticks: { font: { size: 10 } }
