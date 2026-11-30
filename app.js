@@ -778,7 +778,7 @@ function renderHeroChart(data) {
         },
         y: {
           reverse: true,
-          max: 0.20,
+          max: 0.15,
           suggestedMin: 0.12,
           grid: { color: 'rgba(226, 232, 240, 0.6)' },
           title: { display: true, text: 'Daily Best RMSE (Lower is Better)', font: { size: 10, weight: 'bold' } },
