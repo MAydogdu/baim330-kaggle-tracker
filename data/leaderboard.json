@@ -1,6 +1,6 @@
 {
   "competition_id": "house-prices-advanced-regression-techniques",
-  "last_sync": "2026-11-19 08:23:06",
+  "last_sync": "2026-12-02 13:37:59",
   "total_teams": 4,
   "winner": {
     "team_id": 10,
@@ -8,14 +8,14 @@
     "kaggle_name": "BAIM Group",
     "members": "Jill, Juliany, Kyle",
     "is_instructor": false,
-    "latest_score": 0.13051,
-    "best_score": 0.13051,
-    "kaggle_rank": 2441,
-    "last_updated": "2026-11-19 08:23:06",
-    "submission_count": 39,
-    "delta": 0.0,
-    "trend": "unchanged",
-    "notes": "Best eligible submission: List table - Id 1 (30).csv by kyledegroff (0.13051 RMSE)",
+    "latest_score": 0.12654,
+    "best_score": 0.12654,
+    "kaggle_rank": 1918,
+    "last_updated": "2026-12-02 13:37:59",
+    "submission_count": 49,
+    "delta": -0.00397,
+    "trend": "improved",
+    "notes": "Best eligible submission: 3 model ensemble.csv by kyledegroff (0.12654 RMSE)",
     "class_rank": 1
   },
   "phase1": {
@@ -102,14 +102,14 @@
       "kaggle_name": "BAIM Group",
       "members": "Jill, Juliany, Kyle",
       "is_instructor": false,
-      "latest_score": 0.13051,
-      "best_score": 0.13051,
-      "kaggle_rank": 2441,
-      "last_updated": "2026-11-19 08:23:06",
-      "submission_count": 39,
-      "delta": 0.0,
-      "trend": "unchanged",
-      "notes": "Best eligible submission: List table - Id 1 (30).csv by kyledegroff (0.13051 RMSE)",
+      "latest_score": 0.12654,
+      "best_score": 0.12654,
+      "kaggle_rank": 1918,
+      "last_updated": "2026-12-02 13:37:59",
+      "submission_count": 49,
+      "delta": -0.00397,
+      "trend": "improved",
+      "notes": "Best eligible submission: 3 model ensemble.csv by kyledegroff (0.12654 RMSE)",
       "class_rank": 1
     },
     {
@@ -120,11 +120,11 @@
       "is_instructor": false,
       "latest_score": 0.13657,
       "best_score": 0.13657,
-      "kaggle_rank": 3054,
-      "last_updated": "2026-11-19 08:23:06",
+      "kaggle_rank": 2920,
+      "last_updated": "2026-12-02 13:37:59",
       "submission_count": 14,
-      "delta": -0.01103,
-      "trend": "improved",
+      "delta": 0.0,
+      "trend": "unchanged",
       "notes": "Synced from Kaggle Leaderboard (Team: Prediction Pirates)",
       "class_rank": 2
     },
@@ -136,9 +136,9 @@
       "is_instructor": false,
       "latest_score": 0.14541,
       "best_score": 0.14541,
-      "kaggle_rank": 3455,
-      "last_updated": "2026-11-19 08:23:06",
-      "submission_count": 18,
+      "kaggle_rank": 3331,
+      "last_updated": "2026-12-02 13:37:59",
+      "submission_count": 22,
       "delta": 0.0,
       "trend": "unchanged",
       "notes": "Synced from Kaggle Leaderboard (Team: brights)",
@@ -152,9 +152,9 @@
       "is_instructor": true,
       "latest_score": 0.12493,
       "best_score": 0.12493,
-      "kaggle_rank": 1631,
-      "last_updated": "2026-11-19 08:23:06",
-      "submission_count": 68,
+      "kaggle_rank": 1679,
+      "last_updated": "2026-12-02 13:37:59",
+      "submission_count": 122,
       "delta": 0.0,
       "trend": "unchanged",
       "notes": "Synced from Kaggle Leaderboard (Team: BAIM330murt)",
@@ -224,6 +224,13 @@
             "kaggle_rank": 2441,
             "submissions_count": 1,
             "notes": "Best on 2026-11-19 (1 submissions)"
+          },
+          {
+            "x": "2026-12-02",
+            "y": 0.12654,
+            "kaggle_rank": 1918,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-02 (1 submissions)"
           }
         ]
       },
@@ -273,6 +280,13 @@
             "kaggle_rank": 1631,
             "submissions_count": 1,
             "notes": "Best on 2026-11-19 (1 submissions)"
+          },
+          {
+            "x": "2026-12-02",
+            "y": 0.12493,
+            "kaggle_rank": 1679,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-02 (1 submissions)"
           }
         ]
       },
@@ -322,6 +336,13 @@
             "kaggle_rank": 3054,
             "submissions_count": 1,
             "notes": "Best on 2026-11-19 (1 submissions)"
+          },
+          {
+            "x": "2026-12-02",
+            "y": 0.13657,
+            "kaggle_rank": 2920,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-02 (1 submissions)"
           }
         ]
       },
@@ -371,11 +392,62 @@
             "kaggle_rank": 3455,
             "submissions_count": 1,
             "notes": "Best on 2026-11-19 (1 submissions)"
+          },
+          {
+            "x": "2026-12-02",
+            "y": 0.14541,
+            "kaggle_rank": 3331,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-02 (1 submissions)"
           }
         ]
       }
     ],
     "snapshots": [
+      {
+        "id": 68,
+        "team_id": 12,
+        "team_name": "BAIM330murt",
+        "is_instructor": 1,
+        "score": 0.12493,
+        "kaggle_rank": 1679,
+        "recorded_at": "2026-12-02 13:37:59",
+        "notes": "Synced from Kaggle Leaderboard (Team: BAIM330murt)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 67,
+        "team_id": 6,
+        "team_name": "brights",
+        "is_instructor": 0,
+        "score": 0.14541,
+        "kaggle_rank": 3331,
+        "recorded_at": "2026-12-02 13:37:59",
+        "notes": "Synced from Kaggle Leaderboard (Team: brights)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 66,
+        "team_id": 9,
+        "team_name": "Prediction Pirates",
+        "is_instructor": 0,
+        "score": 0.13657,
+        "kaggle_rank": 2920,
+        "recorded_at": "2026-12-02 13:37:59",
+        "notes": "Synced from Kaggle Leaderboard (Team: Prediction Pirates)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 65,
+        "team_id": 10,
+        "team_name": "BAIM Group",
+        "is_instructor": 0,
+        "score": 0.12654,
+        "kaggle_rank": 1918,
+        "recorded_at": "2026-12-02 13:37:59",
+        "notes": "Best eligible submission: 3 model ensemble.csv by kyledegroff (0.12654 RMSE)",
+        "source": "kaggle_api (maydogdu)"
+      },
       {
         "id": 64,
         "team_id": 12,
