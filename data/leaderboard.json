@@ -1,21 +1,21 @@
 {
   "competition_id": "house-prices-advanced-regression-techniques",
-  "last_sync": "2026-12-03 08:00:12",
+  "last_sync": "2026-12-10 07:58:20",
   "total_teams": 4,
   "winner": {
-    "team_id": 9,
-    "name": "Prediction Pirates",
-    "kaggle_name": "Prediction Pirates",
-    "members": "Tommy and Dan",
+    "team_id": 6,
+    "name": "brights",
+    "kaggle_name": "brights",
+    "members": "Corey and Jeffrie",
     "is_instructor": false,
-    "latest_score": 0.11846,
-    "best_score": 0.11846,
-    "kaggle_rank": 428,
-    "last_updated": "2026-12-03 08:00:12",
-    "submission_count": 29,
-    "delta": -0.01811,
+    "latest_score": 0.11209,
+    "best_score": 0.11209,
+    "kaggle_rank": 174,
+    "last_updated": "2026-12-10 07:58:20",
+    "submission_count": 41,
+    "delta": -0.03332,
     "trend": "improved",
-    "notes": "Synced from Kaggle Leaderboard (Team: Prediction Pirates)",
+    "notes": "Synced from Kaggle Leaderboard (Team: brights)",
     "class_rank": 1
   },
   "phase1": {
@@ -97,20 +97,36 @@
   ],
   "standings": [
     {
+      "team_id": 6,
+      "name": "brights",
+      "kaggle_name": "brights",
+      "members": "Corey and Jeffrie",
+      "is_instructor": false,
+      "latest_score": 0.11209,
+      "best_score": 0.11209,
+      "kaggle_rank": 174,
+      "last_updated": "2026-12-10 07:58:20",
+      "submission_count": 41,
+      "delta": -0.03332,
+      "trend": "improved",
+      "notes": "Synced from Kaggle Leaderboard (Team: brights)",
+      "class_rank": 1
+    },
+    {
       "team_id": 9,
       "name": "Prediction Pirates",
       "kaggle_name": "Prediction Pirates",
       "members": "Tommy and Dan",
       "is_instructor": false,
-      "latest_score": 0.11846,
-      "best_score": 0.11846,
-      "kaggle_rank": 428,
-      "last_updated": "2026-12-03 08:00:12",
-      "submission_count": 29,
-      "delta": -0.01811,
+      "latest_score": 0.11486,
+      "best_score": 0.11486,
+      "kaggle_rank": 241,
+      "last_updated": "2026-12-10 07:58:20",
+      "submission_count": 45,
+      "delta": -0.0036,
       "trend": "improved",
       "notes": "Synced from Kaggle Leaderboard (Team: Prediction Pirates)",
-      "class_rank": 1
+      "class_rank": 2
     },
     {
       "team_id": 10,
@@ -118,30 +134,14 @@
       "kaggle_name": "BAIM Group",
       "members": "Jill, Juliany, Kyle",
       "is_instructor": false,
-      "latest_score": 0.12654,
-      "best_score": 0.12654,
-      "kaggle_rank": 1910,
-      "last_updated": "2026-12-03 08:00:12",
+      "latest_score": 0.11882,
+      "best_score": 0.11882,
+      "kaggle_rank": 459,
+      "last_updated": "2026-12-10 07:58:20",
       "submission_count": 49,
-      "delta": 0.0,
-      "trend": "unchanged",
-      "notes": "Best eligible submission: 3 model ensemble.csv by kyledegroff (0.12654 RMSE)",
-      "class_rank": 2
-    },
-    {
-      "team_id": 6,
-      "name": "brights",
-      "kaggle_name": "brights",
-      "members": "Corey and Jeffrie",
-      "is_instructor": false,
-      "latest_score": 0.14541,
-      "best_score": 0.14541,
-      "kaggle_rank": 3324,
-      "last_updated": "2026-12-03 08:00:12",
-      "submission_count": 30,
-      "delta": 0.0,
-      "trend": "unchanged",
-      "notes": "Synced from Kaggle Leaderboard (Team: brights)",
+      "delta": -0.00772,
+      "trend": "improved",
+      "notes": "Best eligible submission: sub_3_top5_hybrid.csv by julianybournigal (0.11882 RMSE)",
       "class_rank": 3
     },
     {
@@ -150,13 +150,13 @@
       "kaggle_name": "BAIM330murt",
       "members": "Murat Aydogdu",
       "is_instructor": true,
-      "latest_score": 0.12493,
-      "best_score": 0.12493,
-      "kaggle_rank": 1673,
-      "last_updated": "2026-12-03 08:00:12",
-      "submission_count": 124,
-      "delta": 0.0,
-      "trend": "unchanged",
+      "latest_score": 0.11882,
+      "best_score": 0.11882,
+      "kaggle_rank": 467,
+      "last_updated": "2026-12-10 07:58:20",
+      "submission_count": 154,
+      "delta": -0.00611,
+      "trend": "improved",
       "notes": "Synced from Kaggle Leaderboard (Team: BAIM330murt)",
       "class_rank": null
     }
@@ -238,6 +238,13 @@
             "kaggle_rank": 1910,
             "submissions_count": 1,
             "notes": "Best on 2026-12-03 (1 submissions)"
+          },
+          {
+            "x": "2026-12-10",
+            "y": 0.11882,
+            "kaggle_rank": 459,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-10 (1 submissions)"
           }
         ]
       },
@@ -301,6 +308,13 @@
             "kaggle_rank": 1673,
             "submissions_count": 1,
             "notes": "Best on 2026-12-03 (1 submissions)"
+          },
+          {
+            "x": "2026-12-10",
+            "y": 0.11882,
+            "kaggle_rank": 467,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-10 (1 submissions)"
           }
         ]
       },
@@ -364,6 +378,13 @@
             "kaggle_rank": 428,
             "submissions_count": 1,
             "notes": "Best on 2026-12-03 (1 submissions)"
+          },
+          {
+            "x": "2026-12-10",
+            "y": 0.11486,
+            "kaggle_rank": 241,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-10 (1 submissions)"
           }
         ]
       },
@@ -427,11 +448,62 @@
             "kaggle_rank": 3324,
             "submissions_count": 1,
             "notes": "Best on 2026-12-03 (1 submissions)"
+          },
+          {
+            "x": "2026-12-10",
+            "y": 0.11209,
+            "kaggle_rank": 174,
+            "submissions_count": 1,
+            "notes": "Best on 2026-12-10 (1 submissions)"
           }
         ]
       }
     ],
     "snapshots": [
+      {
+        "id": 76,
+        "team_id": 12,
+        "team_name": "BAIM330murt",
+        "is_instructor": 1,
+        "score": 0.11882,
+        "kaggle_rank": 467,
+        "recorded_at": "2026-12-10 07:58:20",
+        "notes": "Synced from Kaggle Leaderboard (Team: BAIM330murt)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 75,
+        "team_id": 6,
+        "team_name": "brights",
+        "is_instructor": 0,
+        "score": 0.11209,
+        "kaggle_rank": 174,
+        "recorded_at": "2026-12-10 07:58:20",
+        "notes": "Synced from Kaggle Leaderboard (Team: brights)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 74,
+        "team_id": 9,
+        "team_name": "Prediction Pirates",
+        "is_instructor": 0,
+        "score": 0.11486,
+        "kaggle_rank": 241,
+        "recorded_at": "2026-12-10 07:58:20",
+        "notes": "Synced from Kaggle Leaderboard (Team: Prediction Pirates)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 73,
+        "team_id": 10,
+        "team_name": "BAIM Group",
+        "is_instructor": 0,
+        "score": 0.11882,
+        "kaggle_rank": 459,
+        "recorded_at": "2026-12-10 07:58:20",
+        "notes": "Best eligible submission: sub_3_top5_hybrid.csv by julianybournigal (0.11882 RMSE)",
+        "source": "kaggle_api (maydogdu)"
+      },
       {
         "id": 72,
         "team_id": 12,
