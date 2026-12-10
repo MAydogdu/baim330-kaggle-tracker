@@ -1,6 +1,6 @@
 {
   "competition_id": "house-prices-advanced-regression-techniques",
-  "last_sync": "2026-12-10 07:58:20",
+  "last_sync": "2026-12-10 10:00:02",
   "total_teams": 4,
   "winner": {
     "team_id": 6,
@@ -11,10 +11,10 @@
     "latest_score": 0.11209,
     "best_score": 0.11209,
     "kaggle_rank": 174,
-    "last_updated": "2026-12-10 07:58:20",
+    "last_updated": "2026-12-10 10:00:02",
     "submission_count": 41,
-    "delta": -0.03332,
-    "trend": "improved",
+    "delta": 0.0,
+    "trend": "unchanged",
     "notes": "Synced from Kaggle Leaderboard (Team: brights)",
     "class_rank": 1
   },
@@ -85,14 +85,14 @@
       "deadline": "2026-12-10T10:00:00-05:00",
       "deadline_text": "Thursday, Dec 10 at 10:00 AM EST",
       "short_date": "Dec 10, 10:00 AM EST",
-      "is_completed": false,
-      "winner_name": null,
-      "winner_id": null,
-      "winner_score": null,
-      "winner_members": null,
-      "winner_rank": null,
-      "winner_submissions": null,
-      "finalized_at": null
+      "is_completed": true,
+      "winner_name": "brights",
+      "winner_id": 6,
+      "winner_score": 0.11209,
+      "winner_members": "Corey and Jeffrie",
+      "winner_rank": 174,
+      "winner_submissions": 41,
+      "finalized_at": "2026-12-10 10:00:02"
     }
   ],
   "standings": [
@@ -105,10 +105,10 @@
       "latest_score": 0.11209,
       "best_score": 0.11209,
       "kaggle_rank": 174,
-      "last_updated": "2026-12-10 07:58:20",
+      "last_updated": "2026-12-10 10:00:02",
       "submission_count": 41,
-      "delta": -0.03332,
-      "trend": "improved",
+      "delta": 0.0,
+      "trend": "unchanged",
       "notes": "Synced from Kaggle Leaderboard (Team: brights)",
       "class_rank": 1
     },
@@ -121,10 +121,10 @@
       "latest_score": 0.11486,
       "best_score": 0.11486,
       "kaggle_rank": 241,
-      "last_updated": "2026-12-10 07:58:20",
+      "last_updated": "2026-12-10 10:00:02",
       "submission_count": 45,
-      "delta": -0.0036,
-      "trend": "improved",
+      "delta": 0.0,
+      "trend": "unchanged",
       "notes": "Synced from Kaggle Leaderboard (Team: Prediction Pirates)",
       "class_rank": 2
     },
@@ -137,10 +137,10 @@
       "latest_score": 0.11882,
       "best_score": 0.11882,
       "kaggle_rank": 459,
-      "last_updated": "2026-12-10 07:58:20",
+      "last_updated": "2026-12-10 10:00:02",
       "submission_count": 49,
-      "delta": -0.00772,
-      "trend": "improved",
+      "delta": 0.0,
+      "trend": "unchanged",
       "notes": "Best eligible submission: sub_3_top5_hybrid.csv by julianybournigal (0.11882 RMSE)",
       "class_rank": 3
     },
@@ -153,10 +153,10 @@
       "latest_score": 0.11882,
       "best_score": 0.11882,
       "kaggle_rank": 467,
-      "last_updated": "2026-12-10 07:58:20",
+      "last_updated": "2026-12-10 10:00:02",
       "submission_count": 154,
-      "delta": -0.00611,
-      "trend": "improved",
+      "delta": 0.0,
+      "trend": "unchanged",
       "notes": "Synced from Kaggle Leaderboard (Team: BAIM330murt)",
       "class_rank": null
     }
@@ -243,8 +243,8 @@
             "x": "2026-12-10",
             "y": 0.11882,
             "kaggle_rank": 459,
-            "submissions_count": 1,
-            "notes": "Best on 2026-12-10 (1 submissions)"
+            "submissions_count": 2,
+            "notes": "Best on 2026-12-10 (2 submissions)"
           }
         ]
       },
@@ -313,8 +313,8 @@
             "x": "2026-12-10",
             "y": 0.11882,
             "kaggle_rank": 467,
-            "submissions_count": 1,
-            "notes": "Best on 2026-12-10 (1 submissions)"
+            "submissions_count": 2,
+            "notes": "Best on 2026-12-10 (2 submissions)"
           }
         ]
       },
@@ -383,8 +383,8 @@
             "x": "2026-12-10",
             "y": 0.11486,
             "kaggle_rank": 241,
-            "submissions_count": 1,
-            "notes": "Best on 2026-12-10 (1 submissions)"
+            "submissions_count": 2,
+            "notes": "Best on 2026-12-10 (2 submissions)"
           }
         ]
       },
@@ -453,13 +453,57 @@
             "x": "2026-12-10",
             "y": 0.11209,
             "kaggle_rank": 174,
-            "submissions_count": 1,
-            "notes": "Best on 2026-12-10 (1 submissions)"
+            "submissions_count": 2,
+            "notes": "Best on 2026-12-10 (2 submissions)"
           }
         ]
       }
     ],
     "snapshots": [
+      {
+        "id": 80,
+        "team_id": 12,
+        "team_name": "BAIM330murt",
+        "is_instructor": 1,
+        "score": 0.11882,
+        "kaggle_rank": 467,
+        "recorded_at": "2026-12-10 10:00:02",
+        "notes": "Synced from Kaggle Leaderboard (Team: BAIM330murt)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 79,
+        "team_id": 6,
+        "team_name": "brights",
+        "is_instructor": 0,
+        "score": 0.11209,
+        "kaggle_rank": 174,
+        "recorded_at": "2026-12-10 10:00:02",
+        "notes": "Synced from Kaggle Leaderboard (Team: brights)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 78,
+        "team_id": 9,
+        "team_name": "Prediction Pirates",
+        "is_instructor": 0,
+        "score": 0.11486,
+        "kaggle_rank": 241,
+        "recorded_at": "2026-12-10 10:00:02",
+        "notes": "Synced from Kaggle Leaderboard (Team: Prediction Pirates)",
+        "source": "kaggle_api (maydogdu)"
+      },
+      {
+        "id": 77,
+        "team_id": 10,
+        "team_name": "BAIM Group",
+        "is_instructor": 0,
+        "score": 0.11882,
+        "kaggle_rank": 459,
+        "recorded_at": "2026-12-10 10:00:02",
+        "notes": "Best eligible submission: sub_3_top5_hybrid.csv by julianybournigal (0.11882 RMSE)",
+        "source": "kaggle_api (maydogdu)"
+      },
       {
         "id": 76,
         "team_id": 12,
